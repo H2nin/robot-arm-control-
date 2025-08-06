@@ -1,16 +1,20 @@
-# flutter_application_1
+# Robot Arm Control via Bluetooth
 
-A new Flutter project.
+This Flutter app controls a robotic arm using Bluetooth. It allows scanning for nearby devices, connecting to a microcontroller (e.g., Arduino or ESP32), and sending servo positions using sliders.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
+- Scan and connect to Bluetooth devices.
+- Control 4 servo motors using sliders.
+- Send commands in real time.
+- Reset all motors to default positions.
+- Real-time connection log.
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Requirements
+- Flutter SDK (>=3.0.0)
+- Android device with Bluetooth enabled
+- flutter_blue_plus dependency
+- Microcontroller (Arduino or ESP32) with Bluetooth module
